@@ -4,4 +4,4 @@ app = FastAPI()
 
 @app.get("/")
 def home():
-    return "Bem vindo a API!"
+    return {"ola": "mundo!"}
